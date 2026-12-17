@@ -1,3 +1,7 @@
 Soplo usa @zeppos/zml y @breezystack/lamejs (LGPL-3.0, codificador MP3).
 https://www.npmjs.com/package/@zeppos/zml
 https://www.npmjs.com/package/@breezystack/lamejs
+
+Rumbo (rumbo.zip)
+Datos de mapa: (c) colaboradores de OpenStreetMap, licencia ODbL (openstreetmap.org/copyright). Rutas: Valhalla en FOSSGIS. Busqueda: Photon. Calles: Overpass API.
+Comunicacion: @zeppos/zml.
