@@ -1,0 +1,3 @@
+Soplo usa @zeppos/zml y @breezystack/lamejs (LGPL-3.0, codificador MP3).
+https://www.npmjs.com/package/@zeppos/zml
+https://www.npmjs.com/package/@breezystack/lamejs
