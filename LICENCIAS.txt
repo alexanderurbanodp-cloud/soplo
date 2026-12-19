@@ -5,3 +5,6 @@ https://www.npmjs.com/package/@breezystack/lamejs
 Rumbo (rumbo.zip)
 Datos de mapa: (c) colaboradores de OpenStreetMap, licencia ODbL (openstreetmap.org/copyright). Rutas: Valhalla en FOSSGIS. Busqueda: Photon. Calles: Overpass API.
 Comunicacion: @zeppos/zml.
+
+Ascenso (ascenso.zip)
+Tipografia Saira Condensed, (c) 2016 The Saira Project Authors, licencia SIL Open Font License 1.1 (scripts.sil.org/OFL).
