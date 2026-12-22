@@ -8,3 +8,5 @@ Comunicacion: @zeppos/zml.
 
 Ascenso (ascenso.zip)
 Tipografia Saira Condensed, (c) 2016 The Saira Project Authors, licencia SIL Open Font License 1.1 (scripts.sil.org/OFL).
+
+Tipografia de Rumbo: Outfit, (c) The Outfit Project Authors, licencia SIL Open Font License 1.1.
